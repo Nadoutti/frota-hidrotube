@@ -1,0 +1,15 @@
+{
+  "name": "frota-hidrotube",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python -m unittest discover tests && node --test tests/js/ tests/e2e/",
+    "test:js": "node --test tests/js/",
+    "test:e2e": "node --test tests/e2e/",
+    "icones": "node ferramentas/icones.mjs",
+    "video": "node ferramentas/video-demo.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

@@ -1,0 +1,23 @@
+FROTA HIDROTUBE
+Controle de abastecimentos, manutenções e trocas de óleo da frota.
+
+INSTALAR (só na primeira vez)
+1. Extraia esta pasta para um lugar fixo, por exemplo "Documentos\Frota Hidrotube - programa".
+   Não use a pasta Downloads, que costuma ser limpa.
+2. Dê dois cliques em "Instalar atalhos.bat".
+   Se aparecer "O Windows protegeu o computador", clique em "Mais informações" e depois em "Executar assim mesmo".
+3. Pronto: o app abre sozinho. Daqui para frente, use o atalho "Frota Hidrotube" da Área de Trabalho.
+
+ONDE FICAM OS DADOS
+Na pasta "Documentos\Frota Hidrotube". Todo dia, antes do primeiro lançamento, o app guarda uma cópia
+em "Documentos\Frota Hidrotube\backups" (as últimas 30). Para guardar uma cópia fora do computador,
+copie essa pasta para um pen drive ou para a nuvem de vez em quando.
+
+ATUALIZAR O PROGRAMA
+Feche o app, apague a pasta do programa e extraia a versão nova no mesmo lugar.
+Os dados não ficam na pasta do programa e não são apagados.
+
+SE ALGO DER ERRADO
+- "O servidor do app não está respondendo": feche a janela e abra de novo pelo atalho.
+- O app não abre: reinicie o computador e tente de novo pelo atalho.
+- Os erros do servidor ficam anotados em "Documentos\Frota Hidrotube\servidor.log".

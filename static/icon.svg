@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <rect y="464" width="512" height="48" fill="#c41e3a"/>
+  <!-- marca "HT" da Hidrotube, redesenhada do logo -->
+  <g transform="translate(66 92) scale(0.66)">
+    <polygon fill="#012169" points="88,2 202,2 172,135 285,135 262,237 148,237 117,371 2,371"/>
+    <polygon fill="#c41e3a" points="238,2 580,2 557,102 443,102 382,371 266,371 327,102 214,102"/>
+  </g>
+</svg>
